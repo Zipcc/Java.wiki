@@ -1,2 +1,2 @@
 Welcome to the Java wiki!
-``` interesting int k=245;```  
+``` interesting  t=19-6-7;```  
